@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <!-- Bootstrap -->
+    <link href="./css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom py-4">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fa-solid fa-cloud fs-2 text-info me-2"></i>
+                <div>
+                    <div class="fw-bold">Weather</div>
+                    <small>tagline goes here</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Live cameras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Photos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER IMAGE -->
+    <header class="header-img">
+        <div class="overlay">
+            <div class="container h-100 d-flex align-items-center justify-content-center">
+                <div class="search-box d-flex w-100 justify-content-center">
+                    <input id="cityInput" type="text" class="form-control input-custom" placeholder="Find your location…">
+                    <button onclick="getWeatherByCity()" class="btn btn-primary btn-find">Find</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- WEATHER SECTION -->
+    <section class="container py-5">
+        <div id="weatherRow" class="row g-0 shadow-lg cards-container"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-center py-5">
+        <div class="container">
+            <div class="d-flex justify-content-center mb-4 footer-subscribe">
+                <input type="text" class="form-control email-box" placeholder="Enter your email to subscribe…">
+                <button class="btn btn-primary btn-subscribe">Subscribe</button>
+            </div>
+
+            <div class="social-icons mb-3">
+                <i class="fab fa-facebook-f mx-2"></i>
+                <i class="fab fa-twitter mx-2"></i>
+                <i class="fab fa-google-plus-g mx-2"></i>
+                <i class="fab fa-pinterest mx-2"></i>
+            </div>
+
+            <small class="text-light">Copyright 2014 Company name. Designed by Themezy. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
